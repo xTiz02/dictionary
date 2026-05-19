@@ -1,3 +1,6 @@
+<img width="270" height="600" alt="image" src="https://github.com/user-attachments/assets/6052ad8f-c6f3-463f-bbd8-1916d0f18f4b" />
+
+-----------
 Descripción
 -----------
 `dictionary` es una aplicación Android escrita en Kotlin que muestra resultados de un diccionario en pantalla usando Jetpack Compose. Consulta la API pública en https://api.dictionaryapi.dev/ para obtener definiciones, fonéticas y significados de palabras y las despliega en una lista.
